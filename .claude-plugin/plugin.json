@@ -1,0 +1,1 @@
+{ "name": "chat-ampel", "version": "0.1.0", "description": "Leiste: welche Chats auf dich warten, arbeiten oder fertig sind, plus schwebendes Browserfenster", "types": "./types/index.d.ts" }

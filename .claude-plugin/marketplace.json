@@ -1,0 +1,13 @@
+{
+  "name": "chat-ampel",
+  "owner": {
+    "name": "Robin239"
+  },
+  "plugins": [
+    {
+      "name": "chat-ampel",
+      "source": "./",
+      "description": "Leiste in der Claude-Desktop-App: welche Chats auf dich warten, arbeiten oder fertig sind, plus schwebendes Browserfenster"
+    }
+  ]
+}
